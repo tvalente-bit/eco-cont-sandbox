@@ -4,7 +4,7 @@ slug: "h4-arquivamento"
 projeto: "H4-ARQUIVAMENTO — Projeto sintético de teste do arquivamento"
 contrato_versao: 1
 contrato_hash: "9ad91cbd215470272b3dfd64e649968793f64be5e4ff823286b18ad29b2281b0"
-gerado_em: "2026-11-30T16:27:18-03:00"
+gerado_em: "2026-11-30T17:36:32-03:00"
 gerador: "ze_notion.dossie"
 gerador_versao: "0.4.0"
 formato: 1
@@ -13,7 +13,7 @@ tags: ["livemode", "arquivamento", "dossie"]
 
 # Dossiê do projeto H4-ARQUIVAMENTO — Projeto sintético de teste do arquivamento
 
-> Versão do dossiê: formato 1 · contrato v1 · hash do contrato 9ad91cbd2154 · gerado em 2026-11-30T16:27:18-03:00 por ze_notion.dossie 0.4.0.
+> Versão do dossiê: formato 1 · contrato v1 · hash do contrato 9ad91cbd2154 · gerado em 2026-11-30T17:36:32-03:00 por ze_notion.dossie 0.4.0.
 > Gerado pelo runner do Zé a partir de metadados (sem relatórios nem pareceres). O projeto só conta como
 > finalizado quando a Atena marca `Arquivamento = Confirmado` no banco Projetos.
 
