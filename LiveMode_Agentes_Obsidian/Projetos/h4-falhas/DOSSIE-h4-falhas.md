@@ -4,7 +4,7 @@ slug: "h4-falhas"
 projeto: "H4-FALHAS — Projeto sintético de falhas injetadas do arquivamento"
 contrato_versao: 1
 contrato_hash: "9d1763db930805b70869d2b415510385924eb2694c7a2a3fe8ed7df4c9d32bde"
-gerado_em: "2026-11-30T19:19:09-03:00"
+gerado_em: "2026-12-01T10:51:10-03:00"
 gerador: "ze_notion.dossie"
 gerador_versao: "0.4.0"
 formato: 1
@@ -13,7 +13,7 @@ tags: ["livemode", "arquivamento", "dossie"]
 
 # Dossiê do projeto H4-FALHAS — Projeto sintético de falhas injetadas do arquivamento
 
-> Versão do dossiê: formato 1 · contrato v1 · hash do contrato 9d1763db9308 · gerado em 2026-11-30T19:19:09-03:00 por ze_notion.dossie 0.4.0.
+> Versão do dossiê: formato 1 · contrato v1 · hash do contrato 9d1763db9308 · gerado em 2026-12-01T10:51:10-03:00 por ze_notion.dossie 0.4.0.
 > Gerado pelo runner do Zé a partir de metadados (sem relatórios nem pareceres). O projeto só conta como
 > finalizado quando a Atena marca `Arquivamento = Confirmado` no banco Projetos.
 
